@@ -1,0 +1,6 @@
+streamlit
+nest_asyncio
+openai
+requests
+python-dotenv
+reportlab
